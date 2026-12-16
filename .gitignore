@@ -1,0 +1,18 @@
+# Local Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+# Downloaded model, captured camera output and logs
+assets/hand_landmarker.task
+screenshots/
+recordings/
+*.log
+.DS_Store
+Thumbs.db
+
+captures/
+assets/hand_landmarker.part

@@ -1,0 +1,6 @@
+# Python 3.10 or 3.11 recommended (64-bit).
+# MediaPipe includes opencv-contrib-python; avoid installing two OpenCV wheels.
+mediapipe==0.10.21
+opencv-contrib-python==4.11.0.86
+numpy==1.26.4
+pygame==2.6.1
